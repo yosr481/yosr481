@@ -3,7 +3,7 @@
 C# engineer with 6+ years in real-time 3D simulation and games (Unity), now moving into embedded software.
 Writing C on Linux in the Google x Reichman Embedded & Real-Time Systems program.
 
-- Shipped: Possible One: Lunar Industries (Steam): the versioned save system, crew and shift assignment, missions logic, and performance work
+- Shipped: [Possible One: Lunar Industries](https://store.steampowered.com/app/2276770/Possible_One) (Steam): the versioned save system, crew and shift assignment, missions logic, and performance work
 - GenericDatabase: a reusable pure-C# data library for Unity
 - Notepad Flux: an open-source markdown editor I designed and built with AI assistance
 
